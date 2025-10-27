@@ -1,0 +1,10 @@
+model:
+  type: RandomClassifier
+  n_etimator: 100
+  random_state: 42
+
+date:
+  version: v1
+
+monitoring: 
+  drift_threshold: 0.05

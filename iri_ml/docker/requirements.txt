@@ -1,0 +1,11 @@
+pandas 
+numpy
+scikit-learn
+joblib
+pyyaml
+mlflow
+fastapi
+uvicorn
+alibi-detect
+apache-airflow
+pytest
